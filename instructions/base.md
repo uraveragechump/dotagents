@@ -88,6 +88,8 @@ Use `agent-browser` for web automation. Load the `agent-browser` skill then run 
 
 agent-browser replaces the browser tools that a harness or app provides, such as T3 Code's preview tools and the Codex Browser plugin.
 
+Keep the browser headless. Open a visible browser window, such as with `--headed`, only when the user asks for one.
+
 When the user asks you to connect to their running Chrome, use Claude in Chrome in Claude Code or the Chrome plugin in Codex. Fall back to agent-browser with `--auto-connect`.
 
 You may fall back to the previously mentioned browser tools as a final fallback or if the user requests it.
