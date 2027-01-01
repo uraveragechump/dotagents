@@ -52,18 +52,6 @@ Skills marked "Mine" were written for this repository. The rest come from other 
 | [cf-cli](skills/cf-cli) | Runs Cloudflare's `cf` CLI for DNS, Workers, D1, KV, and R2. | Cloudflare |
 | [android-cli](skills/android-cli) | Runs Google's `android` CLI to create projects, manage the SDK and emulators, run apps on devices, and install more Android skills. | Google |
 
-### Build Expo apps
-
-Every skill in this section comes from Expo. Agents start at [expo-overview](skills/expo-overview), which applies shared setup rules and picks the skill for each Expo or EAS task.
-
-| Area | Skills | What they cover |
-| --- | --- | --- |
-| App UI and routing | [expo-project-structure](skills/expo-project-structure), [expo-router](skills/expo-router), [expo-native-ui](skills/expo-native-ui), [expo-design-system](skills/expo-design-system), [expo-ui](skills/expo-ui), [expo-animation](skills/expo-animation) | Folder layout, Expo Router navigation, platform styling, design tokens, `@expo/ui` native components, and Reanimated motion. |
-| Data, web, and SDK | [expo-data-fetching](skills/expo-data-fetching), [expo-dom](skills/expo-dom), [expo-web-to-native](skills/expo-web-to-native), [expo-examples](skills/expo-examples), [expo-upgrade](skills/expo-upgrade) | Data fetching, Expo DOM webviews, web-to-native migration, `with-*` integration examples, and SDK upgrades. |
-| Native integration | [expo-module](skills/expo-module), [expo-brownfield](skills/expo-brownfield), [expo-dev-client](skills/expo-dev-client), [expo-app-clip](skills/expo-app-clip) | Swift and Kotlin native modules, brownfield apps, custom development clients, and iOS App Clips. |
-| EAS | [eas-app-stores](skills/eas-app-stores), [eas-hosting](skills/eas-hosting), [eas-workflows](skills/eas-workflows), [eas-observe](skills/eas-observe), [eas-update](skills/eas-update), [eas-update-insights](skills/eas-update-insights), [eas-simulator](skills/eas-simulator) | Paid Expo Application Services for store builds and submissions, web hosting, CI and CD workflows, app metrics, over-the-air updates, update health, and remote simulators. |
-| Experimental | [expo-mascot](skills/expo-mascot), [expo-migrate-module](skills/expo-migrate-module) | Animated Rive mascots and Swift or Kotlin module migration to Expo Modules API 2.0, from Expo's experimental plugin. |
-
 ### Coordinate agents
 
 | Skill | What it does | From |
@@ -159,7 +147,6 @@ This repository includes skills from:
 - [Anthropic](https://github.com/anthropics/skills)
 - [Callstack](https://github.com/callstack/agent-device)
 - [Cloudflare](https://github.com/cloudflare/skills)
-- [Expo](https://github.com/expo/skills)
 - [Google](https://github.com/android/skills)
 - [HugoRCD](https://github.com/HugoRCD/hr-folio)
 - [Lauren Tan](https://github.com/cursor/plugins/tree/main/pstack), through pstack

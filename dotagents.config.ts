@@ -3,8 +3,6 @@ import { defineConfig } from "./cli/src/config.ts";
 const tstack = "https://github.com/t3dotgg/tstack/tree/b4260d887cf22bd26617cdf86847138577d46414";
 const pstack = "https://github.com/cursor/plugins/tree/ecaecf2a4bcdf75d2e0ebfcd3a20dcdbcb2320a8/pstack";
 const mattpocock = "https://github.com/mattpocock/skills/tree/6634aff3416b6cd9cc6ac825ab68349096ff35eb";
-const expo = "https://github.com/expo/skills/tree/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo";
-const expoExperiments = "https://github.com/expo/skills/tree/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo-experiments";
 const videojs = "https://github.com/videojs/skills/tree/66afaeb4508f324b0b554700d52cb6a5a7a5b14c";
 const addedCodexMetadata = "Added agents/openai.yaml.";
 
@@ -86,27 +84,6 @@ export default defineConfig({
 		"domain-modeling": {
 			upstream: `${mattpocock}/skills/engineering/domain-modeling`,
 		},
-		"eas-app-stores": {
-			upstream: `${expo}/skills/eas-app-stores`,
-		},
-		"eas-hosting": {
-			upstream: `${expo}/skills/eas-hosting`,
-		},
-		"eas-observe": {
-			upstream: `${expo}/skills/eas-observe`,
-		},
-		"eas-simulator": {
-			upstream: `${expo}/skills/eas-simulator`,
-		},
-		"eas-update": {
-			upstream: `${expo}/skills/eas-update`,
-		},
-		"eas-update-insights": {
-			upstream: `${expo}/skills/eas-update-insights`,
-		},
-		"eas-workflows": {
-			upstream: `${expo}/skills/eas-workflows`,
-		},
 		"engineering-principles": {
 			upstream: `${pstack}/skills`,
 			changes:
@@ -114,60 +91,6 @@ export default defineConfig({
 		},
 		"explain-pr": {
 			harnesses: ["claude-code", "codex", "cursor", "antigravity"],
-		},
-		"expo-animation": {
-			upstream: `${expo}/skills/expo-animation`,
-		},
-		"expo-app-clip": {
-			upstream: `${expo}/skills/expo-app-clip`,
-		},
-		"expo-brownfield": {
-			upstream: `${expo}/skills/expo-brownfield`,
-		},
-		"expo-data-fetching": {
-			upstream: `${expo}/skills/expo-data-fetching`,
-		},
-		"expo-design-system": {
-			upstream: `${expo}/skills/expo-design-system`,
-		},
-		"expo-dev-client": {
-			upstream: `${expo}/skills/expo-dev-client`,
-		},
-		"expo-dom": {
-			upstream: `${expo}/skills/expo-dom`,
-		},
-		"expo-examples": {
-			upstream: `${expo}/skills/expo-examples`,
-		},
-		"expo-module": {
-			upstream: `${expo}/skills/expo-module`,
-		},
-		"expo-native-ui": {
-			upstream: `${expo}/skills/expo-native-ui`,
-		},
-		"expo-overview": {
-			upstream: `${expo}/skills/expo-overview`,
-		},
-		"expo-project-structure": {
-			upstream: `${expo}/skills/expo-project-structure`,
-		},
-		"expo-router": {
-			upstream: `${expo}/skills/expo-router`,
-		},
-		"expo-ui": {
-			upstream: `${expo}/skills/expo-ui`,
-		},
-		"expo-upgrade": {
-			upstream: `${expo}/skills/expo-upgrade`,
-		},
-		"expo-web-to-native": {
-			upstream: `${expo}/skills/expo-web-to-native`,
-		},
-		"expo-mascot": {
-			upstream: `${expoExperiments}/skills/expo-mascot`,
-		},
-		"expo-migrate-module": {
-			upstream: `${expoExperiments}/skills/expo-migrate-module`,
 		},
 		"file-pr": {
 			harnesses: ["claude-code", "codex", "cursor", "antigravity"],
