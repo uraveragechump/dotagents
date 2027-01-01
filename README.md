@@ -18,7 +18,7 @@ Every agent loads [`instructions/base.md`](./instructions/base.md) as its global
 - Run anything I will read through [`unslop`](skills/unslop) first.
 - Use [`agent-browser`](skills/agent-browser) for browser tasks. The one exception is connecting to my running Chrome, where Claude Code and Codex use their own Chrome extensions.
 - Use [`agent-device`](skills/agent-device) to drive mobile, TV, and desktop apps on simulators, emulators, and physical devices. In T3 Code, open them through `device_open` so they show up in the Device panel.
-- Commit at reviewable checkpoints, and push related commits together because pushes to an open PR can trigger paid reviews.
+- Commit at reviewable checkpoints, and push related commits together because pushes to an open PR can trigger paid reviews. Never force-push to `main`.
 
 Codex also loads [`instructions/codex.md`](./instructions/codex.md), which covers working inside its sandbox.
 

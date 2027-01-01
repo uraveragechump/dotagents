@@ -104,11 +104,11 @@ export default defineConfig({
 		},
 		"full-send": {
 			upstream: `${tstack}/skills/full-send`,
-			changes: "Added a step that runs review-loop before opening the PR.",
+			changes: "Added a step that runs review-loop before opening the PR, and a rule against force-pushing the default branch.",
 		},
 		"full-stop": {
 			upstream: `${tstack}/skills/full-stop`,
-			changes: "Added a step that runs review-loop before opening the PR.",
+			changes: "Added a step that runs review-loop before opening the PR, and a rule against force-pushing the default branch.",
 		},
 		grilling: {
 			upstream: `${mattpocock}/skills/productivity/grilling`,

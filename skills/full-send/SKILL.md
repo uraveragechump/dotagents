@@ -11,7 +11,8 @@ Only assume this autonomy when the user explicitly says "full send".
 ## Permissions granted
 
 - Merge the PR once the merge gate passes.
-- Force-push this task's branch with `--force-with-lease` after a rebase.
+- Force-push this task's branch with `--force-with-lease` after a rebase. Never
+  force-push the default branch.
 - Run whatever direct proof or tests the change needs without asking first
   (including browser, simulator/device, app, or dev-server checks). This
   overrides ask-first test rules, not repo rules on *how* to test or what

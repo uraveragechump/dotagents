@@ -80,6 +80,8 @@ Pushes to an open PR can trigger paid reviews. Keep related commits local while 
 
 Push sooner when remote checks are needed to continue, a collaborator needs the commits, or the user explicitly asks.
 
+You may push to `main` unless the project says otherwise. Never force-push to `main`, not even with `--force-with-lease`.
+
 ## Browser Automation
 
 Use `agent-browser` for web automation. Load the `agent-browser` skill then run `agent-browser --help` for all commands.

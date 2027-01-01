@@ -11,6 +11,7 @@ merge it.
 ## Permissions and guardrails
 
 - You may commit, push, rebase, and `--force-with-lease` on this task's branch.
+  Never force-push the default branch.
 - You may run direct proof and tests without asking first (browser, device,
   app, dev server), overriding ask-first test rules.
 - **Never merge**, enable auto-merge, enter a merge queue, push to the default
