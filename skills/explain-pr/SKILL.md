@@ -102,7 +102,7 @@ Keep the prose to about 400 words for one intent and 200 for each one after it, 
 ### 5. Build and look
 
 ```sh
-node <this skill>/scripts/build.ts <body.html> --title "How this PR works" --out <dir>
+fnm exec --using 24 node <this skill>/scripts/build.ts <body.html> --title "How this PR works" --out <dir>
 ```
 
 The build wraps the page, rejects what GitHub's viewer blocks, reports text and arrows that collide, and takes a screenshot of every state and every part of the page. The viewer runs no scripts, loads nothing remote, and opens no links, so everything the reader needs is in the page.

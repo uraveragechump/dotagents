@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import { home, port, version } from "./server.ts";
 
-const help = `Usage: node scripts/monitor.ts <command>
+const help = `Usage: fnm exec --using 24 node scripts/monitor.ts <command>
 
 Follows a T3 Code thread on a live local web page.
 
@@ -29,8 +29,8 @@ Environment:
 Exit codes: 0 done, 1 the command failed and changed nothing, 2 wrong arguments
 
 Examples:
-  node scripts/monitor.ts start 1d643f5f-18dc-4515-a01b-f47cb9986fe9 --every 5
-  echo '{"headline": "Refunds work"}' | node scripts/monitor.ts update 1d643f5f`;
+  fnm exec --using 24 node scripts/monitor.ts start 1d643f5f-18dc-4515-a01b-f47cb9986fe9 --every 5
+  echo '{"headline": "Refunds work"}' | fnm exec --using 24 node scripts/monitor.ts update 1d643f5f`;
 
 const origin = `http://localhost:${port}`;
 
@@ -135,6 +135,6 @@ try {
 	console.log(await run());
 } catch (error) {
 	const isUsage = error instanceof UsageError || (error instanceof TypeError && "code" in error);
-	console.error(`Error: ${error instanceof Error ? error.message : error}${isUsage ? "\nRun node scripts/monitor.ts --help for usage." : ""}`);
+	console.error(`Error: ${error instanceof Error ? error.message : error}${isUsage ? "\nRun fnm exec --using 24 node scripts/monitor.ts --help for usage." : ""}`);
 	process.exitCode = isUsage ? 2 : 1;
 }

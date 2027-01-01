@@ -322,7 +322,7 @@ class Monitor {
 		const script = asset("scripts/monitor.ts");
 		await sendMessage(
 			reportTo,
-			`${refreshPrefix} "${facts.title}". Run \`node ${script} pull ${this.id}\` and follow "Refresh" in ${asset("SKILL.md")}. This message is automatic. The page's server sends one when the thread has news.`,
+			`${refreshPrefix} "${facts.title}". Run \`fnm exec --using 24 node ${script} pull ${this.id}\` and follow "Refresh" in ${asset("SKILL.md")}. This message is automatic. The page's server sends one when the thread has news.`,
 			!userSpoke,
 		);
 		this.#config.sentAt = new Date().toISOString();
@@ -414,7 +414,7 @@ class Monitor {
 				transcript: this.#path("transcript.md"),
 				pullRequests: this.#path("pull-requests.md"),
 				guide: asset("references/writing.md"),
-				command: `node ${asset("scripts/monitor.ts")} update ${this.id}`,
+				command: `fnm exec --using 24 node ${asset("scripts/monitor.ts")} update ${this.id}`,
 				every: this.#config.every,
 				now: new Date(),
 			});

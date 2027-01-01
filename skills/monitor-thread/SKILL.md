@@ -1,7 +1,7 @@
 ---
 name: monitor-thread
 description: Follows a long-running T3 Code thread on a live local web page that shows its plan, progress, finish time, decisions, and what it needs from the user. Use when the user wants to monitor, watch, track, or keep up with another thread or agent, has lost track of what one is doing, or wants its status without interrupting it. Also use for questions about a page this skill made, and for messages that start with "Refresh the progress page for". For one pull request, use babysit-pr instead.
-compatibility: Requires T3 Code with its t3 CLI, on the machine that runs the thread, and Node.js 24.2 or later. Uses gh for pull request times and git for commits when they are available.
+compatibility: Requires T3 Code with its t3 CLI, on the machine that runs the thread, and Node.js 24.2 or later, which its commands select with fnm. Uses gh for pull request times and git for commits when they are available.
 ---
 
 # Monitor thread
@@ -17,7 +17,7 @@ The monitored thread is read-only to you. Never message it, steer it, or change 
 
 ## Available scripts
 
-- **`scripts/monitor.ts`** starts, reads, updates, stops and lists monitors. Run `node scripts/monitor.ts --help` for every command, option and exit code.
+- **`scripts/monitor.ts`** starts, reads, updates, stops and lists monitors. Run `fnm exec --using 24 node scripts/monitor.ts --help` for every command, option and exit code.
 
 It starts the server, `scripts/server.ts`, by itself.
 
@@ -27,7 +27,7 @@ It starts the server, `scripts/server.ts`, by itself.
 - [ ] **2. Start the monitor from this thread.** Add `--every <minutes>` when the user names a pace. The default is 10.
 
   ```bash
-  node scripts/monitor.ts start <thread id>
+  fnm exec --using 24 node scripts/monitor.ts start <thread id>
   ```
 
   It prints the page's address, a digest of the thread, and the paths of the full transcript and pull request list.
@@ -35,7 +35,7 @@ It starts the server, `scripts/server.ts`, by itself.
 - [ ] **4. Write the first story.** Read [`references/writing.md`](references/writing.md) first. It has the update format and the rules for jobs, times and wording. The story is ready when every piece of work the thread has finished, is doing, or has planned is a job, and every open pull request belongs to one.
 
   ```bash
-  node scripts/monitor.ts update <monitor> < update.json
+  fnm exec --using 24 node scripts/monitor.ts update <monitor> < update.json
   ```
 
   A rejected update changes nothing and names every problem. Fix them and send it again.

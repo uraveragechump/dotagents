@@ -6,7 +6,7 @@ The server keeps the thread's state, its latest message, and its pull requests c
 
 ## The update
 
-Send JSON to `node scripts/monitor.ts update <monitor>` on standard input, with only what changed. It merges into the page: `jobs`, `groups` and `needsYou` merge by id, and `null` removes an id or a field. `log` entries and a job's `prs` are added to what is there. Every other list replaces the old one. When nothing on the page would change, send `{}` so the server knows you looked.
+Send JSON to `fnm exec --using 24 node scripts/monitor.ts update <monitor>` on standard input, with only what changed. It merges into the page: `jobs`, `groups` and `needsYou` merge by id, and `null` removes an id or a field. `log` entries and a job's `prs` are added to what is there. Every other list replaces the old one. When nothing on the page would change, send `{}` so the server knows you looked.
 
 ```json
 {
