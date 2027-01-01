@@ -58,6 +58,7 @@ export default defineConfig({
 				"https://github.com/anomalyco/blood/tree/28624cebc12c350a2f943bf6546c1f2a28b73ff3/skills/blood",
 			changes: addedCodexMetadata,
 		},
+		brainstorm: {},
 		"cf-cli": {
 			upstream:
 				"https://github.com/cloudflare/skills/tree/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/cf-cli",

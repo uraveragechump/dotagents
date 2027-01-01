@@ -30,6 +30,7 @@ Skills from uraveragechump or AdiRishi were written for this repository or the o
 
 | Skill | What it does | From |
 | --- | --- | --- |
+| [brainstorm](skills/brainstorm) | Lists ideas, scores them in a table on aesthetics, functionality, and cost, builds the best, and keeps the rest in a doc. | uraveragechump |
 | [grilling](skills/grilling) | Questions uraveragechump about a plan or decision until every open detail is settled. | Matt Pocock |
 | [wayfinder](skills/wayfinder) | Breaks work that is too large for one session into decision tickets on an issue tracker, then works through them one at a time. | Matt Pocock |
 | [codebase-design](skills/codebase-design) | Gives agents a shared vocabulary for designing deep modules and deciding where module boundaries belong. | Matt Pocock |
