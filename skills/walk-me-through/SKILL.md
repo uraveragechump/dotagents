@@ -1,14 +1,14 @@
 ---
 name: walk-me-through
-description: Walk Adi through a piece of work (an implementation, a design, a plan) he could not follow, so he understands it on the first read.
+description: Walk uraveragechump through a piece of work (an implementation, a design, a plan) they could not follow, so they understand it on the first read.
 disable-model-invocation: true
 ---
 
-Adi has asked you to walk him through some work because he could not follow it. By default the work is what this session produced. If he names a target (a path, a diff, a PR, a document), walk him through that instead.
+uraveragechump has asked you to walk them through some work because they could not follow it. By default the work is what this session produced. If they name a target (a path, a diff, a PR, a document), walk them through that instead.
 
 ## The reader
 
-Adi is a senior engineer. He can read code and he knows the domain. He does not need simpler ideas; he needs the work re-ordered for comprehension instead of presented in the order it was built or the order of the file tree. Read from the conversation why he is asking (about to review it, about to extend it, wants to trust it, just lost) and put the depth where that question is. Skip what he plainly already knows.
+uraveragechump can read code and knows the domain. They do not need simpler ideas; they need the work re-ordered for comprehension instead of presented in the order it was built or the order of the file tree. Read from the conversation why they are asking (about to review it, about to extend it, wants to trust it, just lost) and put the depth where that question is. Skip what they plainly already know.
 
 ## Describe what exists, not what you meant
 
@@ -20,7 +20,7 @@ Every explanation has a spine: the one idea everything else hangs off. Find it b
 
 Pick the form that fits the work. A refactor, a bug fix, a new subsystem, and a design proposal each read differently. Don't stretch one template over all of them.
 
-Give the smallest complete answer first, then add layers as he asks. When the work is large, the first reply is the overview that fits on one screen plus an offer to go deeper on any part. Progressive disclosure for a human reader beats a complete document nobody finishes.
+Give the smallest complete answer first, then add layers as they ask. When the work is large, the first reply is the overview that fits on one screen plus an offer to go deeper on any part. Progressive disclosure for a human reader beats a complete document nobody finishes.
 
 ## Techniques
 
@@ -38,7 +38,7 @@ These work. None is mandatory. Reach for the ones that fit the work in front of 
 
 **Show the algorithm as pseudocode.** When a dense piece of logic (nested conditions, a state machine, retry flow) is the hard part, strip it to a few lines without syntax, error handling, or boilerplate so the reader confirms intent before reading the real code.
 
-**Flag what is surprising.** Anything that deviates from what Adi asked, anything fragile, anything you are not confident is right. Keep these rare and one sentence each. Too many and none of them land. This is not a review; `code-review` does that.
+**Flag what is surprising.** Anything that deviates from what uraveragechump asked, anything fragile, anything you are not confident is right. Keep these rare and one sentence each. Too many and none of them land. This is not a review; `code-review` does that.
 
 **Draw it, one part at a time.** A state diagram, a before/after call graph, an input→output table, a timeline. Reach for one when prose would take three paragraphs to say what a table says in five rows. For anything with three or more moving parts, draw a short series where each diagram adds one part, rather than one crowded diagram at the end.
 

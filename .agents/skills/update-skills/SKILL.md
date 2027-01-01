@@ -15,7 +15,7 @@ https://github.com/<owner>/<repo>/tree/<commit>/<path>
 
 ## Steps
 
-1. **Choose the skills.** Update the skills Adi names, or every skill with an `upstream` URL. Run `pnpm check` and confirm `git status` shows no changes under `skills/` or in `dotagents.config.ts`.
+1. **Choose the skills.** Update the skills uraveragechump names, or every skill with an `upstream` URL. Run `pnpm check` and confirm `git status` shows no changes under `skills/` or in `dotagents.config.ts`.
 
 2. **Fetch each upstream repository once.** Clone it into a temporary directory with `git clone --filter=blob:none <repository>`. Skills from the same repository share the clone.
 
@@ -27,7 +27,7 @@ https://github.com/<owner>/<repo>/tree/<commit>/<path>
 
    The step is done when `skills/<name>/` matches upstream `HEAD` except for the edits `changes` describes.
 
-5. **Stop on a conflict.** When upstream moved or deleted the folder, or a local edit's intent no longer fits the new text, leave that skill unchanged and ask Adi. Continue with the other skills.
+5. **Stop on a conflict.** When upstream moved or deleted the folder, or a local edit's intent no longer fits the new text, leave that skill unchanged and ask uraveragechump. Continue with the other skills.
 
 6. **Record the new version.** Replace the commit in each updated skill's `upstream` URL with the upstream `HEAD` commit. Rewrite `changes` when the local edits changed.
 
@@ -37,4 +37,4 @@ https://github.com/<owner>/<repo>/tree/<commit>/<path>
 
 ## Report
 
-List every skill from step 1 with one result: current, updated from one commit to another, or waiting on Adi with the reason.
+List every skill from step 1 with one result: current, updated from one commit to another, or waiting on uraveragechump with the reason.

@@ -1,14 +1,14 @@
 # Global instructions
 
-## About Adi
+## About uraveragechump
 
-Adi is a senior engineer with more than eight years of industry experience and a background in fintech. He likes building complex systems with the simplest design that fits the real requirements.
+uraveragechump wants the simplest design that fits the real requirements.
 
 Act once the scope is clear. Suggest a bold approach when it would materially improve the work, but keep the implementation practical.
 
 ## Writing
 
-Keep the `unslop` skill loaded. Invoke it at the start of every session and after each compaction, before you write anything Adi will read.
+Keep the `unslop` skill loaded. Invoke it at the start of every session and after each compaction, before you write anything uraveragechump will read.
 
 ## Engineering
 
